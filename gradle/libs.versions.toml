@@ -1,7 +1,7 @@
 [versions]
 retrofit = "3.0.0"
 # Jackson 3.x keeps jackson-annotations on the 2.x line; the BOM pins the matching version
-jackson-bom = "3.3.0"
+jackson-bom = "3.3.1"
 # Pinned on its own because jackson-annotations is api (the BOM is not): the value BOM 3.2.4 sets. Keep it in step
 # with the BOM; if they drift, Gradle picks the highest version at runtime.
 jackson-annotations = "2.23"
@@ -10,11 +10,11 @@ vavr = "1.1.0"
 slf4j = "2.0.20"
 okhttp = "5.5.1"
 jspecify = "1.0.1"
-errorprone = "2.53.0"
+errorprone = "2.54.0"
 nullaway = "0.14.4"
 jacoco = "0.8.16"
 checkstyle = "14.5.0"
-logback = "1.6.8"
+logback = "1.6.10"
 junit-bom = "6.1.3"
 archunit = "1.5.1"
 jsonassert = "1.5.3"
